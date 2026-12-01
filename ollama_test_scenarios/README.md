@@ -16,7 +16,7 @@
 ```bash
 # Клонировать репозиторий
 git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
-cd ollama-test-scenarios
+cd ollama_test_scenarios
 
 # Создать и активировать виртуальное окружение (необязательно, но рекомендуется)
 python3 -m venv .venv
@@ -69,10 +69,11 @@ python3 generate_tests.py \
 ## Структура проекта
 
 ```text
-ollama-test-scenarios/
+ollama_test_scenarios/
 ├── generate_tests.py
 ├── requirements.txt
 ├── README.md
+├── test_scenarios.md
 └── examples/
     └── sample_test_scenarios.md
 ```
